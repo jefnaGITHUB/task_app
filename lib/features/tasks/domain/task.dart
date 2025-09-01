@@ -9,14 +9,12 @@ class Task {
     this.isDone = false,
   });
 
-  // Convert Task -> Map for storage
   Map<String, dynamic> toJson() => {
         'title': title,
         'description': description,
         'isDone': isDone,
-  };
+      };
 
-  // Convert Map -> Task for retrieval
   factory Task.fromJson(Map<String, dynamic> json) {
     return Task(
       title: json['title'],
